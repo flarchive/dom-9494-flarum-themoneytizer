@@ -1,0 +1,7 @@
+/vendor/
+/node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+composer.lock

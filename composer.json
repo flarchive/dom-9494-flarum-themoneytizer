@@ -1,0 +1,32 @@
+{
+  "name": "nuovacaptur/flarum-themoneytizer",
+  "description": "The Moneytizer ad formats and consent-aware delivery for Flarum 2",
+  "type": "flarum-extension",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "flarum/core": "^2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "NuovaCaptur\\Moneytizer\\": "src/"
+    }
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "The Moneytizer Optimizer",
+      "category": "feature",
+      "icon": {
+        "name": "fas fa-ad",
+        "backgroundColor": "#b91c1c",
+        "color": "#ffffff"
+      }
+    }
+  },
+  "keywords": [
+    "flarum",
+    "advertising",
+    "themoneytizer",
+    "tcf"
+  ]
+}

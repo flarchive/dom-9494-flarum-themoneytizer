@@ -1,0 +1,193 @@
+nuovacaptur-themoneytizer:
+  admin:
+    navigation: Navigazione interna Flarum
+    navigation_help: Prudente è consigliata; un banner rimosso potrebbe non ricomparire fino al ricaricamento completo. SPA è sperimentale e richiede autorizzazione della rete. Compatibile è sperimentale e ricarica le pagine, interrompendo la fluidità della navigazione.
+    navigation_safe: Prudente (una richiesta per documento)
+    navigation_spa: SPA (sperimentale, previa autorizzazione)
+    navigation_document: Compatibile (sperimentale, ricarica la pagina)
+    liveEnabled: Abilita pubblicità
+    liveEnabled_help: Attiva gli annunci reali. Disattiva i vecchi tag e usa solo formati autorizzati. La CMP deve essere
+      funzionante; prima di attivare verifica con la rete che i tag dinamici rispettino le scelte dei singoli fornitori.
+    cmpEnabled: Abilita CMP integrata
+    cmpEnabled_help: Una sola CMP per pagina.
+    cmp: Codice HTML CMP originale
+    cmp_help: Incolla il codice ufficiale completo. Inserito nel head; solo codice amministrativo fidato.
+    site: Site ID
+    site_help: ID numerico del sito in Moneybox, non ID venditore ads.txt.
+    reserve: Riserva spazio pubblicitario
+
+    distance: Distanza lazy loading (px)
+    distance_help: Margine da 0 a 1000 px.
+    footerSelector: Selettore CSS footer
+    footerSelector_help: Personalizza solo se il tema usa un footer diverso. Body e html vengono ignorati.
+    railId: ID elemento laterale destro (20, facoltativo)
+    railId_help: 'Solo se il tag Moneybox include la regola CSS specifica. Inserisci l’ID senza #; altrimenti lascia vuoto.'
+    device_all: Tutti
+    device_desktop: Desktop (larghezza da 1024 px)
+    device_mobile: Mobile (larghezza fino a 1023 px)
+    pos_top: Inizio pagina (fuori dal contenuto)
+    pos_belowHero: Sotto banner di benvenuto
+    pos_aboveList: Sopra elenco discussioni
+    pos_belowList: Sotto elenco discussioni
+    pos_sidebar: Sidebar superiore
+    pos_sidebarBottom: Sidebar inferiore
+    pos_afterFirstPost: Dopo il primo post
+    pos_discussionEnd: Fine discussione (contenuto visibile)
+    pos_beforeFooter: Sopra footer
+    pos_afterFooter: Sotto footer
+    ad1: Super banner alto (1)
+    ad1_help: Posizionamento selezionabile.
+    async1: Async — Super banner alto (1)
+    async1_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device1: Dispositivi — Super banner alto (1)
+    device1_help: In base alla larghezza iniziale della finestra.
+    position1: Posizione — Super banner alto (1)
+    position1_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazy1: Lazy loading — Super banner alto (1)
+    lazy1_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktop1: Altezza desktop — Super banner alto (1) (px)
+    desktop1_help: Altezza minima da 0 a 1200.
+    mobile1: Altezza mobile — Super banner alto (1) (px)
+    mobile1_help: Altezza minima da 0 a 1200.
+    ad2: Rettangolo alto (2)
+    ad2_help: Posizionamento selezionabile.
+    async2: Async — Rettangolo alto (2)
+    async2_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device2: Dispositivi — Rettangolo alto (2)
+    device2_help: In base alla larghezza iniziale della finestra.
+    position2: Posizione — Rettangolo alto (2)
+    position2_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazy2: Lazy loading — Rettangolo alto (2)
+    lazy2_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktop2: Altezza desktop — Rettangolo alto (2) (px)
+    desktop2_help: Altezza minima da 0 a 1200.
+    mobile2: Altezza mobile — Rettangolo alto (2) (px)
+    mobile2_help: Altezza minima da 0 a 1200.
+    ad31: Billboard (31)
+    ad31_help: Posizionamento selezionabile.
+    async31: Async — Billboard (31)
+    async31_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device31: Dispositivi — Billboard (31)
+    device31_help: In base alla larghezza iniziale della finestra.
+    position31: Posizione — Billboard (31)
+    position31_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazy31: Lazy loading — Billboard (31)
+    lazy31_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktop31: Altezza desktop — Billboard (31) (px)
+    desktop31_help: Altezza minima da 0 a 1200.
+    mobile31: Altezza mobile — Billboard (31) (px)
+    mobile31_help: Altezza minima da 0 a 1200.
+    ad28: Super banner basso (28)
+    ad28_help: Posizionamento selezionabile.
+    async28: Async — Super banner basso (28)
+    async28_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device28: Dispositivi — Super banner basso (28)
+    device28_help: In base alla larghezza iniziale della finestra.
+    position28: Posizione — Super banner basso (28)
+    position28_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazy28: Lazy loading — Super banner basso (28)
+    lazy28_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktop28: Altezza desktop — Super banner basso (28) (px)
+    desktop28_help: Altezza minima da 0 a 1200.
+    mobile28: Altezza mobile — Super banner basso (28) (px)
+    mobile28_help: Altezza minima da 0 a 1200.
+    ad16: Contenuti raccomandati (16)
+    ad16_help: Posizionamento selezionabile.
+    async16: Async — Contenuti raccomandati (16)
+    async16_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device16: Dispositivi — Contenuti raccomandati (16)
+    device16_help: In base alla larghezza iniziale della finestra.
+    position16: Posizione — Contenuti raccomandati (16)
+    position16_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazy16: Lazy loading — Contenuti raccomandati (16)
+    lazy16_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktop16: Altezza desktop — Contenuti raccomandati (16) (px)
+    desktop16_help: Altezza minima da 0 a 1200.
+    mobile16: Altezza mobile — Contenuti raccomandati (16) (px)
+    mobile16_help: Altezza minima da 0 a 1200.
+    ad6: Footer / Slide-in (6)
+    ad6_help: Posizionamento gestito dal tag della rete.
+    async6: Async — Footer / Slide-in (6)
+    async6_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device6: Dispositivi — Footer / Slide-in (6)
+    device6_help: In base alla larghezza iniziale della finestra.
+    ad11: In-text (11)
+    ad11_help: Posizionamento gestito dal tag della rete.
+    async11: Async — In-text (11)
+    async11_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device11: Dispositivi — In-text (11)
+    device11_help: In base alla larghezza iniziale della finestra.
+    ad15: Interstitial (15)
+    ad15_help: Formato invasivo; lascia disattivato se non necessario.
+    async15: Async — Interstitial (15)
+    async15_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device15: Dispositivi — Interstitial (15)
+    device15_help: In base alla larghezza iniziale della finestra.
+    ad5: Skin (5)
+    ad5_help: Formato desktop, gestito dalla rete. Verifica spazio laterale e compatibilità.
+    async5: Async — Skin (5)
+    async5_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device5: Dispositivi — Skin (5)
+    device5_help: In base alla larghezza iniziale della finestra.
+    ad20: Doppio megaskyscraper (20)
+    ad20_help: Formato desktop, gestito dalla rete. Verifica spazio laterale e compatibilità.
+    async20: Async — Doppio megaskyscraper (20)
+    async20_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device20: Dispositivi — Doppio megaskyscraper (20)
+    device20_help: In base alla larghezza iniziale della finestra.
+    ad39: POP (39)
+    ad39_help: Formato invasivo; lascia disattivato se non necessario.
+    async39: Async — POP (39)
+    async39_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    device39: Dispositivi — POP (39)
+    device39_help: In base alla larghezza iniziale della finestra.
+    adlarge: Rettangolo grande
+    adlarge_help: Posizionamento selezionabile. Richiede il suo ID confermato da Moneybox.
+    formatIdlarge: Format ID — Rettangolo grande
+    formatIdlarge_help: Dal codice generato; vuoto = non erogato.
+    asynclarge: Async — Rettangolo grande
+    asynclarge_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    devicelarge: Dispositivi — Rettangolo grande
+    devicelarge_help: In base alla larghezza iniziale della finestra.
+    positionlarge: Posizione — Rettangolo grande
+    positionlarge_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazylarge: Lazy loading — Rettangolo grande
+    lazylarge_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktoplarge: Altezza desktop — Rettangolo grande (px)
+    desktoplarge_help: Altezza minima da 0 a 1200.
+    mobilelarge: Altezza mobile — Rettangolo grande (px)
+    mobilelarge_help: Altezza minima da 0 a 1200.
+    adlower: Rettangolo basso
+    adlower_help: Posizionamento selezionabile. Richiede il suo ID confermato da Moneybox.
+    formatIdlower: Format ID — Rettangolo basso
+    formatIdlower_help: Dal codice generato; vuoto = non erogato.
+    asynclower: Async — Rettangolo basso
+    asynclower_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    devicelower: Dispositivi — Rettangolo basso
+    devicelower_help: In base alla larghezza iniziale della finestra.
+    positionlower: Posizione — Rettangolo basso
+    positionlower_help: Le posizioni interne dipendono dal tema. Sidebar solo desktop e con spazio sufficiente.
+    lazylower: Lazy loading — Rettangolo basso
+    lazylower_help: Carica vicino alla finestra; nessun refresh aggiuntivo.
+    desktoplower: Altezza desktop — Rettangolo basso (px)
+    desktoplower_help: Altezza minima da 0 a 1200.
+    mobilelower: Altezza mobile — Rettangolo basso (px)
+    mobilelower_help: Altezza minima da 0 a 1200.
+    adskyrail: Double Skyrail
+    adskyrail_help: Formato desktop, gestito dalla rete. Verifica spazio laterale e compatibilità. Richiede il suo ID confermato
+      da Moneybox.
+    formatIdskyrail: Format ID — Double Skyrail
+    formatIdskyrail_help: Dal codice generato; vuoto = non erogato.
+    asyncskyrail: Async — Double Skyrail
+    asyncskyrail_help: Caricamento dinamico; OFF non equivale a tag sincrono nel parser HTML.
+    deviceskyrail: Dispositivi — Double Skyrail
+    deviceskyrail_help: In base alla larghezza iniziale della finestra.
+    menu_title: "Gestione formati pubblicitari"
+    menu_general: "Generale e CMP"
+    menu_help: "Seleziona un formato per modificarne le impostazioni. Salva le modifiche con il pulsante in fondo; il cambio di sezione non annulla le modifiche."
+    menu_enabled_count: "attivi"
+    menu_on: "Attivo"
+    menu_off: "Disattivato"
+    heroSelector: "Selettore CSS benvenuto (facoltativo)"
+    heroSelector_help: "Solo per temi personalizzati. Lascia vuoto per usare i selettori automatici."
+    reserve_help: "Riserva altezza minima nel contenitore esterno dopo il consenso. Non ridimensiona gli annunci e non garantisce CLS zero."

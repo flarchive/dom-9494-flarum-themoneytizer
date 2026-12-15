@@ -1,0 +1,28 @@
+// Only applies inside the Moneytizer extension's own settings form.
+.nc-tmz-menu { margin-bottom: 22px; }
+.nc-tmz-menu-heading { font-size: 17px; font-weight: 700; }
+.nc-tmz-menu-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; margin: 14px 0 20px; }
+.nc-tmz-menu-button { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left; white-space: normal; min-width: 0; min-height: 54px; padding: 8px 11px; line-height: 1.35; }
+.nc-tmz-menu-label { font-weight: 600; overflow-wrap: anywhere; }
+.nc-tmz-menu-state { font-size: 11px; margin-top: 3px; }
+.nc-tmz-menu-button:not(.Button--primary) .is-on { color: #438d22; }
+.nc-tmz-menu-button:not(.Button--primary) .is-off { opacity: .7; }
+.nc-tmz-section-title { margin: 0; padding: 12px 0; border-top: 1px solid var(--control-bg); }
+// Native fields remain mounted to preserve Flarum settings streams and reset support.
+.nc-tmz-menu[data-active="general"] ~ .nc-tmz-field:not(.nc-tmz-group-general) { display: none; }
+.nc-tmz-menu[data-active="1"] ~ .nc-tmz-field:not(.nc-tmz-group-1) { display: none; }
+.nc-tmz-menu[data-active="2"] ~ .nc-tmz-field:not(.nc-tmz-group-2) { display: none; }
+.nc-tmz-menu[data-active="31"] ~ .nc-tmz-field:not(.nc-tmz-group-31) { display: none; }
+.nc-tmz-menu[data-active="28"] ~ .nc-tmz-field:not(.nc-tmz-group-28) { display: none; }
+.nc-tmz-menu[data-active="16"] ~ .nc-tmz-field:not(.nc-tmz-group-16) { display: none; }
+.nc-tmz-menu[data-active="6"] ~ .nc-tmz-field:not(.nc-tmz-group-6) { display: none; }
+.nc-tmz-menu[data-active="11"] ~ .nc-tmz-field:not(.nc-tmz-group-11) { display: none; }
+.nc-tmz-menu[data-active="15"] ~ .nc-tmz-field:not(.nc-tmz-group-15) { display: none; }
+.nc-tmz-menu[data-active="5"] ~ .nc-tmz-field:not(.nc-tmz-group-5) { display: none; }
+.nc-tmz-menu[data-active="20"] ~ .nc-tmz-field:not(.nc-tmz-group-20) { display: none; }
+.nc-tmz-menu[data-active="39"] ~ .nc-tmz-field:not(.nc-tmz-group-39) { display: none; }
+.nc-tmz-menu[data-active="large"] ~ .nc-tmz-field:not(.nc-tmz-group-large) { display: none; }
+.nc-tmz-menu[data-active="lower"] ~ .nc-tmz-field:not(.nc-tmz-group-lower) { display: none; }
+.nc-tmz-menu[data-active="skyrail"] ~ .nc-tmz-field:not(.nc-tmz-group-skyrail) { display: none; }
+
+@media (min-width: 900px) { .nc-tmz-menu-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }

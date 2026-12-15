@@ -1,0 +1,142 @@
+[
+  {
+    "key": "1",
+    "id": 1,
+    "kind": "banner",
+    "position": "top",
+    "device": "all",
+    "heightDesktop": 90,
+    "heightMobile": 100,
+    "asyncDefault": true
+  },
+  {
+    "key": "2",
+    "id": 2,
+    "kind": "banner",
+    "position": "sidebar",
+    "device": "all",
+    "heightDesktop": 250,
+    "heightMobile": 250,
+    "asyncDefault": true
+  },
+  {
+    "key": "31",
+    "id": 31,
+    "kind": "banner",
+    "position": "top",
+    "device": "all",
+    "heightDesktop": 250,
+    "heightMobile": 250,
+    "asyncDefault": true
+  },
+  {
+    "key": "28",
+    "id": 28,
+    "kind": "banner",
+    "position": "beforeFooter",
+    "device": "all",
+    "heightDesktop": 90,
+    "heightMobile": 100,
+    "asyncDefault": true
+  },
+  {
+    "key": "16",
+    "id": 16,
+    "kind": "banner",
+    "position": "discussionEnd",
+    "device": "all",
+    "heightDesktop": 350,
+    "heightMobile": 350,
+    "asyncDefault": true
+  },
+  {
+    "key": "6",
+    "id": 6,
+    "kind": "auto",
+    "position": "auto",
+    "device": "all",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "11",
+    "id": 11,
+    "kind": "auto",
+    "position": "auto",
+    "device": "all",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "15",
+    "id": 15,
+    "kind": "auto",
+    "position": "auto",
+    "device": "all",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "5",
+    "id": 5,
+    "kind": "auto",
+    "position": "auto",
+    "device": "desktop",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "20",
+    "id": 20,
+    "kind": "auto",
+    "position": "auto",
+    "device": "desktop",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "39",
+    "id": 39,
+    "kind": "auto",
+    "position": "auto",
+    "device": "all",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  },
+  {
+    "key": "large",
+    "id": null,
+    "kind": "banner",
+    "position": "sidebar",
+    "device": "all",
+    "heightDesktop": 600,
+    "heightMobile": 600,
+    "asyncDefault": true
+  },
+  {
+    "key": "lower",
+    "id": null,
+    "kind": "banner",
+    "position": "beforeFooter",
+    "device": "all",
+    "heightDesktop": 250,
+    "heightMobile": 250,
+    "asyncDefault": true
+  },
+  {
+    "key": "skyrail",
+    "id": null,
+    "kind": "auto",
+    "position": "auto",
+    "device": "desktop",
+    "heightDesktop": 0,
+    "heightMobile": 0,
+    "asyncDefault": false
+  }
+]
